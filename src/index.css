@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+html {
+  direction: rtl;
+}
+
+body {
+  margin: 0;
+  background: #0a0a0a;
+  font-family: "Cairo", system-ui, sans-serif;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.1rem 2rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  color: #fff;
+  background-image: linear-gradient(to right, #f97316, #ea580c);
+  box-shadow: 0 4px 20px rgba(249, 115, 22, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(249, 115, 22, 0.45);
+}
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 45px 45px;
+}
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 1rem;
+  border-radius: 9999px;
+  background-color: rgba(249, 115, 22, 0.1);
+  border: 1px solid rgba(249, 115, 22, 0.3);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #d4d4d4;
+}
+.gradient-text {
+  background-image: linear-gradient(to right, #f97316, #fbbf24);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-secondary {
+  padding: 1.1rem 2rem;
+  border-radius: 9999px;
+  border: 1px solid #262626;
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: #fff;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  border-color: rgba(249, 115, 22, 0.5);
+  background-color: rgba(249, 115, 22, 0.05);
+}
+
+.glass-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-radius: 1rem;
+  background-color: rgba(22, 22, 22, 0.6);
+  border: 1px solid #262626;
+  backdrop-filter: blur(12px);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.8s ease both;
+}
+.section-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+
+.section-subtitle {
+  font-size: 1.125rem;
+  color: #a3a3a3;
+}
+
+.card {
+  background-color: #161616;
+  border: 1px solid #262626;
+  border-radius: 1rem;
+  transition: all 0.5s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
